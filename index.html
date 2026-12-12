@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图标库预览</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#111;color:#eee}
+header{position:sticky;top:0;background:#111e;padding:16px;backdrop-filter:blur(8px)}
+input{width:100%;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid #333;background:#1c1c1e;color:#eee;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:14px;padding:16px}
+.card{background:#1c1c1e;border-radius:16px;padding:12px;text-align:center;cursor:pointer}
+.card img{width:72px;height:72px;object-fit:contain;border-radius:16px}
+.card div{font-size:12px;margin-top:8px;word-break:break-all;color:#bbb}
+</style></head><body>
+<header><h2 id="title">图标库</h2><p id="desc"></p>
+<input id="q" placeholder="搜索图标，点卡片复制 URL"></header>
+<main class="grid" id="grid"></main>
+<script>
+let icons=[];
+const grid=document.getElementById('grid');
+function render(list){grid.innerHTML=list.map(i=>
+ `<div class="card" onclick="navigator.clipboard.writeText('${i.url}');this.querySelector('div').textContent='已复制 URL'">
+  <img loading="lazy" src="${i.url}"><div>${i.name}</div></div>`).join('')}
+fetch('rexicon.json').then(r=>r.json()).then(d=>{
+ document.getElementById('title').textContent=d.name;
+ document.getElementById('desc').textContent=d.description;
+ icons=d.icons;render(icons)});
+document.getElementById('q').oninput=e=>{
+ const q=e.target.value.trim().toLowerCase();
+ render(icons.filter(i=>i.name.toLowerCase().includes(q)))};
+</script></body></html>
