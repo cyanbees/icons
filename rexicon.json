@@ -1,6 +1,6 @@
 {
   "name": "cyanbees 图标库",
-  "description": "cyanbees Rex 图标库 · 共59个图标 by cyanbees | 更新日期：2026-12-12",
+  "description": "cyanbees Rex 图标库 · 共60个图标 by cyanbees | 更新日期：2026-12-12",
   "icons": [
     {
       "name": "123AV",
@@ -141,6 +141,10 @@
     {
       "name": "JAVMOVE",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/JAVMOVE.png"
+    },
+    {
+      "name": "KanAV",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/KanAV.png"
     },
     {
       "name": "Kirakira",
