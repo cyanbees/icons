@@ -1,7 +1,11 @@
 {
   "name": "cyanbees 图标库",
-  "description": "cyanbees Rex 图标库 · 共52个图标 by cyanbees | 更新日期：2026-12-12",
+  "description": "cyanbees Rex 图标库 · 共59个图标 by cyanbees | 更新日期：2026-12-12",
   "icons": [
+    {
+      "name": "123AV",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/123AV.png"
+    },
     {
       "name": "Attackers",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/Attackers.png"
@@ -115,12 +119,28 @@
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/GIGA.png"
     },
     {
+      "name": "GetAV",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/GetAV.png"
+    },
+    {
       "name": "GloryQuest",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/GloryQuest.png"
     },
     {
       "name": "Honnaka",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/Honnaka.png"
+    },
+    {
+      "name": "INSAV",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/INSAV.png"
+    },
+    {
+      "name": "JAVDAY",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/JAVDAY.png"
+    },
+    {
+      "name": "JAVMOVE",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/JAVMOVE.png"
     },
     {
       "name": "Kirakira",
@@ -131,8 +151,16 @@
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/MAX-A.png"
     },
     {
+      "name": "Manko",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/Manko.png"
+    },
+    {
       "name": "ManyVids",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/ManyVids.png"
+    },
+    {
+      "name": "MissAV",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/MissAV.png"
     },
     {
       "name": "Missav_1",
