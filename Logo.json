@@ -1,6 +1,6 @@
 {
   "name": "PDBLogo",
-  "description": "cyanbees Rex 图标库 · 共60个图标 by cyanbees | 更新日期：2026-12-12",
+  "description": "cyanbees Rex 图标库 · 共58个图标 by cyanbees | 更新日期：2026-12-12",
   "icons": [
     {
       "name": "123AV",
@@ -167,10 +167,6 @@
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/MissAV.png"
     },
     {
-      "name": "Missav_1",
-      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/Missav_1.png"
-    },
-    {
       "name": "Mousouzoku",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/Mousouzoku.png"
     },
@@ -185,10 +181,6 @@
     {
       "name": "PRIVATE",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/PRIVATE.png"
-    },
-    {
-      "name": "Porn_Javday",
-      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/Porn_Javday.png"
     },
     {
       "name": "Porn_Javrate",
