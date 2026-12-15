@@ -1,10 +1,14 @@
 {
   "name": "cyanbees 图标库",
-  "description": "cyanbees Rex 图标库 · 共58个图标 by cyanbees | 更新日期：2026-12-12",
+  "description": "cyanbees Rex 图标库 · 共59个图标 by cyanbees | 更新日期：2026-12-15",
   "icons": [
     {
       "name": "123AV",
       "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/123AV.png"
+    },
+    {
+      "name": "91Porn",
+      "url": "https://raw.githubusercontent.com/cyanbees/icons/main/Logo/91Porn.png"
     },
     {
       "name": "Attackers",
