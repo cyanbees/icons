@@ -1,6 +1,6 @@
 # cyanbees 图标库
 
-Rex 图标库，收录 AV 厂商与站点 Logo，共 58 个图标。
+Rex 图标库，收录 AV 厂商与站点 Logo，共 59 个图标。
 
 ## Rex 订阅地址
 
@@ -29,4 +29,4 @@ https://raw.githubusercontent.com/cyanbees/icons/main/rexicon.json
 ## 说明
 
 - 部分图标（如 `BLACKED`、`VIXEN`、`WIFEY`、`DEEPER`、`NaughtyAmerica`）是白字透明底，在深色界面显示正常，在白色背景上看起来像空白。
-- 2026-12-12 清理了 20 个失效文件（18 个限流错误文本冒充的 PNG、2 张占位图），并新增 Manko、MissAV、JAVDAY、GetAV、JAVMOVE、123AV、INSAV、KanAV 8 个站点图标。
+- 2026-12-12 清理了 20 个失效文件（18 个限流错误文本冒充的 PNG、2 张占位图），并新增 Manko、MissAV、JAVDAY、GetAV、JAVMOVE、123AV、INSAV、KanAV 8 个站点图标；2026-12-15 新增 91Porn。
